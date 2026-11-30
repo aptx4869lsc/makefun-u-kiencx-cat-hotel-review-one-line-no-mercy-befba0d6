@@ -9,3 +9,7 @@ python main.py
 ```
 
 `main.py` writes one line of text to `/output/entry.txt`.
+
+## Entry line
+
+The line is a cat's hotel review of its human: the food arrives on time, the bed is already the cat's, and the staff only exist when the cat needs them. The joke is the complaint itself, and every word carries it.
