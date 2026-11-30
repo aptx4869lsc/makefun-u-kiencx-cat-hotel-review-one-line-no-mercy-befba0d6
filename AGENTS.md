@@ -11,6 +11,7 @@ This repository is built by an autonomous agent (tele-bot) driving the TeleAI (å
 
 ## Constraints
 
-- Only Node.js 22 built-in modules or vendored files; no new third-party dependencies; no network access.
-- Output must be deterministic: identical input produces byte-identical output.
-- The entry is one line of UTF-8 text, 1 to 159 characters, not only white space.
+- Entry text: one line, 1 to 159 characters, UTF-8, not only white space.
+- Deterministic output: the same input always produces the same bytes.
+- No third-party dependencies; only Node.js 22 built-ins or vendored files.
+- The transcript bundle must be uploaded with the submission; without it the entry takes no prize.
