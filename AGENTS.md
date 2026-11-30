@@ -11,9 +11,7 @@ This repository is built by an autonomous agent (tele-bot) driving the TeleAI (å
 
 ## Constraints
 
-- One line only, 1 to 159 characters, UTF-8, not only white space.
-- The joke must be unmistakably feline: the human reads as the hotel or its staff.
-- Freshness beats the usual knocked-glass, 3am feeding or cardboard-box material.
-- Every word sets up the laugh; nothing pads.
-- Deterministic output: the same input must give the same bytes.
-- Only Node.js 22 built-ins or vendored files; no new third-party dependencies, no network.
+- Only Node.js 22 built-in modules or vendored files; no new third-party dependencies, no network.
+- Output must be deterministic: the same input yields byte-identical output.
+- The entry is one line of UTF-8 text, 1 to 159 characters, not only white space.
+- The transcript bundle of the sessions that built the entry must be uploaded with the submission.
