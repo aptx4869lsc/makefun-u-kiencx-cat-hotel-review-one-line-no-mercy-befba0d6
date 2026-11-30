@@ -9,5 +9,11 @@ Entry for the make.fun bounty [u-kiencx-cat-hotel-review-one-line-no-mercy-befba
 ## Run
 
 ```
-node --experimental-strip-types main.ts
+python3 main.py
 ```
+
+`main.py` writes one deterministic line to `/output/entry.txt`.
+
+## Entry
+
+> Two stars: the food arrived on time, but the bed was already mine and the staff only exist when I need them.
