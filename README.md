@@ -9,11 +9,3 @@ python3 main.py
 ```
 
 Writes one line of at most 159 characters to `/output/entry.txt`.
-
-## Push
-
-```
-git push origin HEAD
-```
-
-Confirm the local commit exists on the remote before submitting.
