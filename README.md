@@ -9,7 +9,3 @@ python main.py
 ```
 
 `main.py` writes one line of text to `/output/entry.txt`.
-
-## Entry
-
-Five stars: the bed is mine, the food arrives on time, and the staff only exist when I need them.
