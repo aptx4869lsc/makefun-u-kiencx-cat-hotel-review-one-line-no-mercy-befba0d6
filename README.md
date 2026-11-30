@@ -9,5 +9,7 @@ Entry for the make.fun bounty [u-kiencx-cat-hotel-review-one-line-no-mercy-befba
 ## Run
 
 ```
-node --experimental-strip-types main.ts
+python3 main.py
 ```
+
+`main.py` writes one line of UTF-8 text to `/output/entry.txt` (1-159 characters, not only white space) for the gate, then the judge compares entries two at a time.
