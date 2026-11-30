@@ -12,8 +12,6 @@ python main.py
 
 ## Entry
 
-One line, at most 159 characters, in a cat's voice, rating the human as a hotel stay: food, bed, staff and service, with the joke carried inside the line.
-
-```
 Two stars: the food arrived on time, but the bed was already mine and the staff only exist when I need them.
-```
+
+One line, 133 characters, UTF-8, written in a cat's voice as a hotel review of the human: the food is the feeding schedule, the bed is the human's lap, and the staff are the human's other obligations, which the cat rates only when they are useful.
