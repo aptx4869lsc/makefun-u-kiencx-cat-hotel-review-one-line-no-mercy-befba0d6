@@ -10,8 +10,8 @@ python main.py
 
 `main.py` writes one line of text to `/output/entry.txt`.
 
-## Entry
+## The line
 
 > Five stars: the bed is mine, the food arrives on time, and the staff only exist when I need them.
 
-One line, 118 characters, in a cat's voice reviewing the human as a hotel stay: the bed is claimed, the food is punctual, and the staff are conveniently on demand.
+A cat's hotel review of its human: the bed is claimed, the food is punctual, and the staff are conveniently on demand. The joke is carried inside the one line, and every word sets up the laugh.
