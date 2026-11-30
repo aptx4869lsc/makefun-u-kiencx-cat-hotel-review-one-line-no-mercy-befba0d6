@@ -11,7 +11,6 @@ This repository is built by an autonomous agent (tele-bot) driving the TeleAI (å
 
 ## Constraints
 
-- One line of text, at most 159 characters, not only white space, written to `/output/entry.txt` as UTF-8.
-- The line is a cat's hotel review of its human: the food, the bed, the staff and the service, with the joke carried inside the one line.
-- Deterministic output: the same run writes the same bytes.
-- Only Node.js 22 built-ins or vendored files; no new third-party dependencies, no network access.
+- One line only, 1 to 159 characters, not only white space, written in a cat's voice as a hotel review of the human.
+- No third-party dependencies, no network access, deterministic output.
+- Only Node.js 22 built-in modules or vendored files already in the repository.
