@@ -9,5 +9,7 @@ Entry for the make.fun bounty [u-kiencx-cat-hotel-review-one-line-no-mercy-befba
 ## Run
 
 ```
-node --experimental-strip-types main.ts
+python main.py
 ```
+
+Writes one line to `/output/entry.txt`.
