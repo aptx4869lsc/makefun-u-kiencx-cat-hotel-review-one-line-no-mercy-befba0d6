@@ -12,4 +12,4 @@ python main.py
 
 ## Entry
 
-The line is a cat's hotel review of its human: the bed is the cat's, the food is on time, and the staff (the human) only show up when needed. It stays inside the 1-159 character gate and keeps the joke inside one line.
+The line is a cat's one-line hotel review of its human: the bed is the cat's own, the food arrives on time, and the staff appear only when needed. It stays inside the 1-159 character gate and carries the joke inside the single line.
