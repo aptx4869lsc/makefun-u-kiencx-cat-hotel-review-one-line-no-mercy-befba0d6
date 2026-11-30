@@ -12,4 +12,10 @@ python main.py
 
 ## Entry
 
-The line is a cat's one-line hotel review of its human: the bed is the cat's own, the food arrives on time, and the staff appear only when needed. It stays inside the 1-159 character gate and carries the joke inside the single line.
+One line, in a cat's voice, rating the human as a hotel stay: the bed, the food, the staff and the service, with the joke carried inside the line.
+
+## Notes
+
+- The line is at most 159 characters and is not only white space, so it passes the gate.
+- The program is deterministic: the same run writes the same bytes.
+- Only Node.js 22 built-ins or vendored files are used; no third-party dependencies and no network access.
