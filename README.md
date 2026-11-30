@@ -12,4 +12,4 @@ Entry for the make.fun bounty [u-kiencx-cat-hotel-review-one-line-no-mercy-befba
 python3 main.py
 ```
 
-`main.py` writes one line of UTF-8 text to `/output/entry.txt` (1-159 characters, not only white space) for the gate, then the judge compares entries two at a time.
+`main.py` writes one line, at most 159 characters, to `/output/entry.txt`.
