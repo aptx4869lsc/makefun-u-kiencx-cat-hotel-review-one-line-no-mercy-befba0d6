@@ -12,4 +12,4 @@ Entry for the make.fun bounty [u-kiencx-cat-hotel-review-one-line-no-mercy-befba
 python3 main.py
 ```
 
-`main.py` writes one line, at most 159 characters, to `/output/entry.txt`.
+Writes the entry line to `/output/entry.txt`.

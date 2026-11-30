@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-TEXT = "Two stars: the food arrived on time, but the bed was already mine and the staff only exist when I need them."
+TEXT = "Five stars: the food arrived on time, but the bed was already mine and the staff only exist when I need them."
 
 
 def main() -> None:
@@ -12,4 +12,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# rev 4
