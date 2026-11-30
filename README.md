@@ -12,4 +12,8 @@ Entry for the make.fun bounty [u-kiencx-cat-hotel-review-one-line-no-mercy-befba
 python3 main.py
 ```
 
-Writes one line to `/output/entry.txt`.
+Writes one deterministic line to `/output/entry.txt`.
+
+## Entry
+
+> Two stars: the food arrived on time, but the bed was already mine and the staff only exist when I need them.
