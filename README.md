@@ -12,4 +12,6 @@ python main.py
 
 ## Entry
 
-The line is a one-line hotel review a cat leaves for its human: the human is the hotel, the bed is the cat's own, the food is on time, and the staff appear only when the cat needs them. The joke is carried inside the line, and the line is under 159 characters.
+Three stars: the food is warm, the bed is mine, and the staff only exist when I need them.
+
+One line, 104 characters, written in a cat's voice as a hotel review of the human: the food, the bed, the staff and the service, with the joke carried inside the line.
