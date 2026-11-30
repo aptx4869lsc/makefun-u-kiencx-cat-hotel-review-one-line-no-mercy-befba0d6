@@ -11,6 +11,6 @@ This repository is built by an autonomous agent (tele-bot) driving the TeleAI (å
 
 ## Constraints
 
-- Node.js 22 built-ins or vendored files only; no new third-party dependencies, no network.
-- Deterministic output: the same input always produces the same bytes.
-- The entry is one line of 1 to 159 characters, not only white space.
+- Node.js 22 built-ins or vendored files only; no new third-party dependencies; no network.
+- Deterministic output: the same input produces byte-identical results.
+- The entry text is one line, 1-159 characters, not only white space.

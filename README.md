@@ -12,6 +12,6 @@ python main.py
 
 ## Entry
 
-Two stars: the food arrived on time, but the bed was already mine and the staff only exist when I need them.
+> Two stars: the food arrived on time, but the bed was already mine and the staff only exist when I need them.
 
-One line, 133 characters, UTF-8, written in a cat's voice as a hotel review of the human: the food is the feeding schedule, the bed is the human's lap, and the staff are the human's other obligations, which the cat rates only when they are useful.
+One line, 137 characters, UTF-8, deterministic.
