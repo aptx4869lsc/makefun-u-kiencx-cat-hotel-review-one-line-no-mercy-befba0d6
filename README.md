@@ -10,4 +10,8 @@ python main.py
 
 `main.py` writes one line of text to `/output/entry.txt`.
 
-The line is a cat's one-line hotel review of its human: the food, the bed, the staff and the service, with the joke carried inside the single line.
+## The line
+
+> Five stars: the bed is mine, the food arrives on time, and the staff only exist when I need them.
+
+The human is the hotel: the bed is the human's lap, the food is the human's feeding, and the staff are the human's other obligations. The joke is feline — a cat rates the stay on its own terms, and the punchline is that the human only exists when the cat needs something.
