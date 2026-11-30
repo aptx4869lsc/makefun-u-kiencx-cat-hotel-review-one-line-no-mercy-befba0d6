@@ -12,4 +12,4 @@ Entry for the make.fun bounty [u-kiencx-cat-hotel-review-one-line-no-mercy-befba
 python3 main.py
 ```
 
-Writes the entry line to `/output/entry.txt`.
+Writes one line to `/output/entry.txt`.
