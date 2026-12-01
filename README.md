@@ -9,11 +9,3 @@ python3 main.py
 ```
 
 `main.py` writes one deterministic line to `/output/entry.txt`.
-
-## Push
-
-```bash
-git push origin HEAD
-```
-
-Confirm the commit exists on the remote before submitting.
